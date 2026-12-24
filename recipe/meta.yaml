@@ -1,5 +1,5 @@
 {% set name = "laserbeamsize" %}
-{% set version = "2.6.0" %}
+{% set version = "2.6.1" %}
 {% set python_min = "3.11" %}
 
 package:
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/laserbeamsize-{{ version }}.tar.gz
-  sha256: ec47a6ad034157a8332dde5f521dfa35b07942afe9ea5fa6ffb4768e67a874ab
+  sha256: 4003c4f598a42888b3fb414ee44f243c50bc529e95959df9caea1872302c386e
 
 build:
   noarch: python
